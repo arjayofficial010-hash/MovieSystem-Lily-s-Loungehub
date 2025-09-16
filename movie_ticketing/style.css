@@ -1,0 +1,190 @@
+/* style.css - Movie Ticketing System Aesthetic with Orange/Red/Yellow accents */
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-image: url(arjay.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+/* HEADER */
+.main-header {
+  background: #000000;
+  padding: 20px 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 30px;
+  border-radius: 12px;
+  margin: 20px auto; /* center horizontally */
+}
+
+.main-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-header .logo img {
+  height: 60px; 
+  width: auto;
+  border-radius: 6px;
+}
+
+.main-header h1 {
+  margin: 0;
+  color: #fffffd;
+  font-size: 32px;
+}
+
+.main-header nav a {
+  color: #efe522;
+  text-decoration: none;
+  padding: 8px 12px;
+  margin-left: 8px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 8px;
+  transition: .2s;
+}
+.main-header nav a:hover {
+  transform: translateY(-2px);
+  background: #efe522;
+  color: #111;
+}
+
+/* CONTAINER */
+.container { 
+  padding: 20px; 
+  max-width: 1100px; 
+  margin: 20px auto; 
+}
+
+/* CARD */
+.card {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* AUTH (Login/Signup) */
+.auth-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  min-height: 100vh; /* full screen */
+  padding: 0;
+}
+.auth-wrap .card { width: 320px; }
+
+/* INPUTS */
+input, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+input::placeholder, textarea::placeholder {
+  color: #ddd;
+}
+
+/* BUTTONS */
+button, .btn {
+  background: linear-gradient(90deg, #ff8a00, #ff2b2b);
+  color: #111;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform .12s, box-shadow .12s;
+}
+button:hover, .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(255,50,0,0.3);
+}
+
+/* MOVIES */
+.movies-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+  gap: 16px; 
+  margin-top: 12px; 
+}
+.movie-card { 
+  padding: 12px; 
+  border-radius: 10px; 
+  text-align: left; 
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+}
+.movie-card img { 
+  width: 100%; 
+  height: auto; 
+  border-radius: 8px; 
+  display: block; 
+  margin-bottom: 8px; 
+}
+.movies-grid .movie-card p { 
+  font-size: 14px; 
+  color: #eaeaea; 
+}
+
+/* TABLES */
+.table { width:100%; border-collapse: collapse; margin-top:10px; }
+.table th, .table td { 
+  padding:10px 8px; 
+  border-bottom:1px solid rgba(255,255,255,0.08); 
+  text-align:left; 
+}
+
+/* ALERTS */
+.error { 
+  color:#ffb3b3; 
+  background: rgba(255,0,0,0.1); 
+  padding:8px; 
+  border-radius:6px; 
+}
+.success { 
+  color:#b2ffb2; 
+  background: rgba(0,255,0,0.1); 
+  padding:8px; 
+  border-radius:6px; 
+}
+
+/* NOTIFICATIONS */
+.notification {
+  background: rgba(255, 196, 0, 0.15);
+  border: 1px solid rgba(255, 150, 0, 0.4);
+  padding: 10px 14px;
+  margin: 8px 0;
+  border-radius: 8px;
+  color: #fff8dc;
+  font-size: 15px;
+}
+
+.notification.unread {
+  background: rgba(255, 87, 34, 0.2);
+  border-color: rgba(255, 87, 34, 0.6);
+  font-weight: bold;
+}
+
+.notification small {
+  display: block;
+  font-size: 12px;
+  color: #ccc;
+  margin-top: 4px;
+}
